@@ -1,0 +1,15 @@
+Rubik's Cube solver — attribution
+
+The solver in main.ts is an original implementation, written for this entry,
+of Herbert Kociemba's two-phase algorithm for the 3x3x3 cube
+(https://kociemba.org/cube.htm). The algorithm itself — the cubie model, the
+coordinate system (corner/edge orientation and permutation), the pruning
+tables and the two-phase search — follows Kociemba's published description.
+No code was copied from any existing solver; the tables are generated at
+runtime by this program.
+
+The competition kit's house baseline (two-phase 1.0.0, derived from cubejs
+1.3.2, MIT) was used only as a benchmark to measure against, and its
+checker and generator were used to verify this entry's answers locally.
+
+MIT licence for this entry: see LICENSE.
